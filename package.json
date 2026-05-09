@@ -1,0 +1,21 @@
+{
+  "name": "kucing-official",
+  "version": "1.0.0",
+  "description": "Kucing Official - Premium Video Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "bot": "node bot.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-telegram-bot-api": "^0.64.0",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "videos": {
+    "asia": [],
+    "lokal": [],
+    "barat": []
+  },
+  "tokens": {
+    "smartlink": 0,
+    "socialbar": 0,
+    "popunder": 0,
+    "nativebanner": 0,
+    "banner468x60": 0,
+    "banner160x300": 0,
+    "banner160x600": 0,
+    "banner320x50": 0,
+    "banner300x250": 0,
+    "banner728x90": 0
+  },
+  "adsterra_codes": {
+    "smartlink": "",
+    "socialbar": "",
+    "popunder": "",
+    "nativebanner": "",
+    "banner468x60": "",
+    "banner160x300": "",
+    "banner160x600": "",
+    "banner320x50": "",
+    "banner300x250": "",
+    "banner728x90": ""
+  },
+  "settings": {
+    "site_name": "Kucing Official",
+    "total_videos": 0
+  }
+}
